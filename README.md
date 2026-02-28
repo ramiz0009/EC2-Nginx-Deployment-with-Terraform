@@ -108,7 +108,15 @@ Type `yes` when prompted.
 
 > Add screenshots here after deploying:
 > - Terminal output of `terraform apply` showing the `nginx_url` output
-> - Browser screenshot of the custom Nginx page at `http://<public-ip>`
+ <img width="961" height="840" alt="image" src="https://github.com/user-attachments/assets/cdcf6c84-a59c-4c85-94f8-b5201b454664" />
+
+ <img width="796" height="462" alt="image" src="https://github.com/user-attachments/assets/df9d186f-0b60-4398-b8dd-f41b2d7394fc" />
+
+
+> - Browser screenshot of the custom Nginx page at "http://3.8.183.49"
+
+<img width="1752" height="873" alt="image" src="https://github.com/user-attachments/assets/c7940d0d-d02c-4867-b73e-7437fee2ab11" />
+
 
 ---
 
